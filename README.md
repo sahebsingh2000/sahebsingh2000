@@ -2,29 +2,28 @@
 
 **Forward Deployed & Applied AI Engineer | Data & Security Systems**
 
-MSc Advanced Computer Science (Computer Security, NCSC-Certified), **The University of Manchester** · ex-**ZS Associates** · **ISC2 CC**
+MSc Advanced Computer Science (Computer Security, NCSC-certified), **The University of Manchester** · ex-**ZS Associates** · **ISC2 CC**
 
-I build production **AI agent workflows, RBAC-hardened APIs, and cloud data pipelines**—bridging enterprise stakeholder discovery with reliable Python, SQL, and cloud engineering.
+I take AI and data work from a messy real-world process to something people use every day, and I make sure it's safe to trust.
 
-* **Enterprise Delivery:** Engineered reusable Python, PySpark, SQL, Hive, and Snowflake pipelines for a **$1.13M global pharma analytics platform** (Bayer, Johnson & Johnson) at **ZS Associates** (~70% faster ETL delivery, 98% production SLA).
-* **Applied AI & Evals:** Built Python LLM evaluation harnesses, Pydantic validators, and M365 Copilot/Power Automate workflows (>60% admin overhead reduction) for UK enterprise clients (**PMI & Capella International**), plus multi-tenant WhatsApp commerce orchestration (**Vyapar Sutra AI**) and API/security architecture for **Favstar V2**.
-* **Security-First Engineering:** NCSC-certified MSc in Computer Security, **ISC2 Certified in Cybersecurity (CC)**, least-privilege RBAC, PII masking, and GDPR governance.
+* **Enterprise delivery (ZS Associates):** built the SQL/PySpark pipelines behind a pharma commercial analytics platform used by ~2,000 people at Bayer. I was the single ticket owner for those users (team-wide 98% SLA), and turned recurring ETL builds into a reusable template (estimated ~50% less build effort).
+* **Applied AI and evaluation:** 200+ hours evaluating multi-step AI agents (Stellar AI); cloud, security and IAM training modules plus Python/Pydantic validation scripts (PMI & Capella International); took a WhatsApp LLM assistant into daily use across 20 offline shops (Vyapar Sutra).
+* **Building now:** co-founder and technical lead on the **Favstar V2** rebuild (Python, FastAPI, PostgreSQL, Snowflake ingestion).
+* **Security-first:** MSc in Computer Security, ISC2 CC, PII redaction, row-level security, GDPR-aware design.
 
-### Pinned Projects
+### Pinned projects
 
-| Repository | Focus | Core Stack |
+| Repository | What it does | Stack |
 | :--- | :--- | :--- |
-| **[`regulated-rag-eval-harness`](https://github.com/sahebsingh2000/regulated-rag-eval-harness)** | Multi-tenant, RBAC-scoped RAG service with PII redaction, deterministic tool-calling workflow, PostgreSQL RLS schema, and CI/CD regression eval gates | Python, FastAPI, Pydantic, PostgreSQL (`pgvector` + RLS), PyTest, Docker, GitHub Actions |
-| **[`cloud-lakehouse-dbt-pipeline`](https://github.com/sahebsingh2000/cloud-lakehouse-dbt-pipeline)** | End-to-end idempotent Airflow + AWS S3 + Snowflake + dbt Kimball star-schema lakehouse with automated data-quality & freshness tests | Python, Apache Airflow, AWS S3, Snowflake, dbt, SQL, Docker |
-| **[`cloud-ids-explainable-ai`](https://github.com/sahebsingh2000/cloud-ids-explainable-ai)** | Leak-free XGBoost + SHAP/LIME cloud intrusion detection pipeline refactored from my University of Manchester MSc dissertation (CSE-CIC-IDS2018) | Python, XGBoost, SHAP, LIME, Scikit-Learn, Pandas |
-| **[`vyapar-sutra-architecture`](https://github.com/sahebsingh2000/vyapar-sutra-architecture)** | Modular 3-stage multi-tenant WhatsApp conversational commerce architecture (`Brand_Id` isolation, Hinglish product discovery, session memory) | WhatsApp Cloud API / AiSensy, n8n, LangChain, RAG, SQL |
+| **[`regulated-rag-eval-harness`](https://github.com/sahebsingh2000/regulated-rag-eval-harness)** | RAG service for regulated data: PostgreSQL row-level security for tenant isolation, deterministic PII redaction, and a 20-case evaluation gate in CI | Python, FastAPI, LangGraph, PostgreSQL, Docker, GitHub Actions |
+| **[`cloud-ids-explainable-ai`](https://github.com/sahebsingh2000/cloud-ids-explainable-ai)** | Explainable intrusion detection from my Manchester MSc dissertation: XGBoost with SHAP/LIME explanations (CSE-CIC-IDS2018) | Python, XGBoost, SHAP, LIME, scikit-learn, pandas |
 
-### Core Technical Stack
+### Core stack
 
-* **Languages & Databases:** Python (`FastAPI`, `PySpark`, `Pandas`, `Pydantic`, `PyTest`), SQL (`Snowflake`, `PostgreSQL`, `T-SQL`), TypeScript/React, Bash
-* **AI & Agentic Systems:** LLM Orchestration & Tool Calling, `LangChain`, `LangGraph`, `n8n`, RAG Pipelines, Automated Eval Harnesses (`RAGAS` / LLM-as-a-Judge), `XGBoost`, `SHAP`/`LIME`
-* **Data, Cloud & DevOps:** `Apache Airflow`, `dbt` (Kimball Star Schema, SCD Type 2), `Snowflake`, `AWS` (S3, EC2, RDS, Redshift, Lambda, IAM, CloudWatch), `Docker`, `GitHub Actions` CI/CD, `Power BI`
-* **Security & Governance:** `ISC2 CC`, `ISO 27001`, Least-Privilege RBAC, PII Masking, GDPR Compliance, Production RCA (`Jira`, `ServiceNow`)
+* **Languages and data:** Python (FastAPI, Pydantic, pandas, PySpark, pytest), SQL (Snowflake, PostgreSQL)
+* **AI and agents:** LLM workflows (LangChain, LangGraph), RAG, agent evaluation, PII redaction, local LLMs (Ollama, LM Studio), n8n
+* **Cloud and DevOps:** AWS (S3, EC2, RDS, IAM), Docker, GitHub Actions
+* **Security and governance:** ISC2 CC; ISO 27001, NIST CSF, GDPR and risk assessment (MSc / ISC2 CC coursework)
 
 ### Connect
 
